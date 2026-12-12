@@ -16,6 +16,15 @@ I’m studying for the BIT degree at the University of Moratuwa, with a focus on
 currently_learning: [networking, linux hardening, web app security]
 practising_on:      [TryHackMe, Hack The Box, picoCTF]
 open_to:            [internships, CTF teams, collaboration]
+
+<div align="center">
+
+```text
+PASTE YOUR ART HERE
+```
+
+</div>
+
 ```
 
 ## `$ ls ~/toolkit`
